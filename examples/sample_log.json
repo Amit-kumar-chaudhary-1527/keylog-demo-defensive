@@ -1,0 +1,4828 @@
+{
+  "meta": {
+    "generated_at": "2025-10-18T18:40:55.799193",
+    "note": "synthetic keystroke log for demo. No real key capture."
+  },
+  "events": [
+    {
+      "timestamp": "2025-10-18T18:30:55.796064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.053064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.291064",
+      "window": "VSCode - project",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.394064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.520064",
+      "window": "VSCode - project",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.644064",
+      "window": "VSCode - project",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.759064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:56.936064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:30:57.205064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:57.333064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:57.520064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:57.606064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:57.831064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:58.123064",
+      "window": "VSCode - project",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:58.341064",
+      "window": "VSCode - project",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:58.621064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:30:58.862064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:59.059064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:59.190064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:30:59.467064",
+      "window": "VSCode - project",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:59.631064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:30:59.805064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:06.890064",
+      "window": "Notepad",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:07.081064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:07.269064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:07.430064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:07.704064",
+      "window": "Notepad",
+      "key": "w"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:07.860064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:07.977064",
+      "window": "Notepad",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:08.264064",
+      "window": "Notepad",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:08.445064",
+      "window": "Notepad",
+      "key": ":"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:08.686064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:08.825064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:09.044064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:09.266064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:09.356064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:09.491064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:09.753064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:10.002064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:10.188064",
+      "window": "Notepad",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:17.438064",
+      "window": "Terminal",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:17.522064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:17.663064",
+      "window": "Terminal",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:17.888064",
+      "window": "Terminal",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:18.121064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:18.311064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:18.504064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:18.802064",
+      "window": "Terminal",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:18.922064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:19.161064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:19.424064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:19.523064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:19.672064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:19.762064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:19.970064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:20.269064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:20.372064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:20.544064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:20.794064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:21.036064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:21.302064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:21.554064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:21.689064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:21.988064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:22.083064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:22.226064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:22.359064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:22.636064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:49.853064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:49.954064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:50.047064",
+      "window": "Notepad",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:50.293064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:50.503064",
+      "window": "Notepad",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:50.749064",
+      "window": "Notepad",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:50.855064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:51.059064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:51.222064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:51.405064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:51.500064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:51.750064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:51.881064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:52.028064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:52.292064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:52.546064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:52.787064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:52.944064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:53.024064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:31:53.229064",
+      "window": "Notepad",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:53.380064",
+      "window": "Notepad",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:31:53.529064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:10.749064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:10.947064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:11.161064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:11.444064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:11.655064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:11.901064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:12.043064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:12.234064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:12.527064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:12.676064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:12.936064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:13.116064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:13.388064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:13.617064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:13.838064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.044064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.210064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.296064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.405064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.542064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.816064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:14.901064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:15.108064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:15.380064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:15.478064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:15.737064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:15.887064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:15.993064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:32.135064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:32.321064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:32.521064",
+      "window": "Notepad",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:32.769064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:32.895064",
+      "window": "Notepad",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:33.164064",
+      "window": "Notepad",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:33.432064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:33.648064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:33.730064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:33.880064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:34.045064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:34.233064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:34.523064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:34.778064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:34.998064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:35.276064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:35.514064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:35.659064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:35.933064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:36.052064",
+      "window": "Notepad",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:36.283064",
+      "window": "Notepad",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:36.426064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:45.563064",
+      "window": "VSCode - project",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:45.852064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.026064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.153064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.266064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.354064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.434064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.558064",
+      "window": "VSCode - project",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.770064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:46.953064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:47.233064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:47.520064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:47.608064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:47.770064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:47.867064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:48.099064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:48.366064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:48.522064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:48.647064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:48.858064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:49.076064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:32:49.360064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:49.498064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:49.679064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:49.774064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:49.937064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:50.035064",
+      "window": "VSCode - project",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:32:50.118064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:13.226064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:13.403064",
+      "window": "Microsoft Word - report.docx",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:13.691064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:13.988064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:14.115064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:14.382064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:14.542064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:14.761064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:14.898064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:15.030064",
+      "window": "Microsoft Word - report.docx",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:15.223064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:15.470064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:15.751064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:15.859064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:15.966064",
+      "window": "Microsoft Word - report.docx",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:16.208064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:16.298064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:16.556064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:16.763064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:16.869064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:17.010064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:17.140064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:17.382064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:17.504064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:17.620064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:17.821064",
+      "window": "Microsoft Word - report.docx",
+      "key": "c"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:18.053064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:42.263064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:42.525064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:42.761064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:42.896064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:43.148064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:43.429064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:43.542064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:43.772064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:44.057064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:44.197064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:44.435064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:44.614064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:44.879064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:44.959064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:45.097064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:45.356064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:45.540064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:45.663064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:45.748064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:45.945064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:46.041064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:33:46.181064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:46.349064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:46.521064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:46.787064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:47.079064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:47.262064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:33:47.532064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:04.616064",
+      "window": "Chrome - Gmail",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:04.813064",
+      "window": "Chrome - Gmail",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:04.978064",
+      "window": "Chrome - Gmail",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:05.183064",
+      "window": "Chrome - Gmail",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:05.374064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:05.519064",
+      "window": "Chrome - Gmail",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:05.709064",
+      "window": "Chrome - Gmail",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:05.974064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:06.239064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:06.391064",
+      "window": "Chrome - Gmail",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:06.639064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:06.901064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:06.996064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:07.282064",
+      "window": "Chrome - Gmail",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:07.566064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:07.721064",
+      "window": "Chrome - Gmail",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:07.840064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:08.023064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:08.250064",
+      "window": "Chrome - Gmail",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:08.525064",
+      "window": "Chrome - Gmail",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:08.683064",
+      "window": "Chrome - Gmail",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:08.860064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:09.064064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:09.281064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:09.424064",
+      "window": "Chrome - Gmail",
+      "key": "c"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:09.547064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:40.783064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.005064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.132064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.343064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.505064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.632064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.734064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.864064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:41.973064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:42.265064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:42.556064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:42.710064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:42.862064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:43.147064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:43.359064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:43.589064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:43.704064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:43.997064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:44.293064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:44.444064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:44.587064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:34:44.766064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:44.878064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:45.110064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:45.288064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:45.398064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:45.482064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:34:45.575064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:15.701064",
+      "window": "Terminal",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:15.881064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:16.071064",
+      "window": "Terminal",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:16.155064",
+      "window": "Terminal",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:16.268064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:16.446064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:16.657064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:16.854064",
+      "window": "Terminal",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:17.123064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:17.340064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:17.500064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:17.714064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:17.885064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:18.061064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:18.297064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:18.597064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:18.771064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:18.892064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:19.041064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:19.135064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:19.226064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:19.510064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:19.774064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:19.995064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:20.132064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:20.289064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:20.516064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:20.754064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:34.902064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:35.141064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:35.410064",
+      "window": "Notepad",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:35.648064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:35.916064",
+      "window": "Notepad",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:36.007064",
+      "window": "Notepad",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:36.198064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:36.455064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:36.687064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:36.976064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:37.275064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:37.386064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:37.667064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:37.801064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:37.997064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:38.287064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:38.466064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:38.748064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:38.849064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:35:39.132064",
+      "window": "Notepad",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:39.242064",
+      "window": "Notepad",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:35:39.525064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:04.805064",
+      "window": "Notepad",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:05.054064",
+      "window": "Notepad",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:05.195064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:05.373064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:05.611064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:05.886064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:06.004064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:06.280064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:06.526064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:06.637064",
+      "window": "Notepad",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:06.916064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:07.141064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:07.269064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:07.510064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:07.651064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:07.939064",
+      "window": "Notepad",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:08.125064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:08.236064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:08.461064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:08.597064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:08.832064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:08.914064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:09.192064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:09.409064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:09.504064",
+      "window": "Notepad",
+      "key": "c"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:09.664064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:40.789064",
+      "window": "Terminal",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:40.884064",
+      "window": "Terminal",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:41.122064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:41.227064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:41.348064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:41.560064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:41.660064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:41.833064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:42.035064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:42.263064",
+      "window": "Terminal",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:42.343064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:42.497064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:42.685064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:42.915064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:43.188064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:43.354064",
+      "window": "Terminal",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:43.584064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:43.691064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:43.870064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:43.975064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:44.195064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:44.316064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:44.457064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:44.650064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:44.791064",
+      "window": "Terminal",
+      "key": "c"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:45.079064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:52.357064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:52.504064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:52.630064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:52.833064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:53.036064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:53.144064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:53.419064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:53.500064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:53.742064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:53.839064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:54.001064",
+      "window": "Microsoft Word - report.docx",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:54.163064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:54.349064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:54.494064",
+      "window": "Microsoft Word - report.docx",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:54.583064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:54.847064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:55.054064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:36:55.221064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:55.359064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:55.495064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:36:55.588064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:12.706064",
+      "window": "Chrome - Gmail",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:12.821064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:12.998064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:13.146064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:13.237064",
+      "window": "Chrome - Gmail",
+      "key": "w"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:13.453064",
+      "window": "Chrome - Gmail",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:13.667064",
+      "window": "Chrome - Gmail",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:13.762064",
+      "window": "Chrome - Gmail",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:13.962064",
+      "window": "Chrome - Gmail",
+      "key": ":"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:14.056064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:37:14.254064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:14.362064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:14.550064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:14.743064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:15.039064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:15.303064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:15.544064",
+      "window": "Chrome - Gmail",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:15.654064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:15.903064",
+      "window": "Chrome - Gmail",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:45.074064",
+      "window": "Notepad",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:45.307064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:45.581064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:45.746064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.019064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.124064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.283064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.387064",
+      "window": "Notepad",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.622064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.763064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:46.907064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:37:47.082064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:47.218064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:47.305064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:37:47.408064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:47.658064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:37:47.929064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:48.216064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:48.299064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:48.489064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:48.736064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:37:48.839064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:49.031064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:49.324064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:49.583064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:49.725064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:49.828064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:37:49.984064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:07.120064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:07.227064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:07.417064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:07.624064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:07.715064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:07.796064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:08.050064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:38:08.172064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:08.300064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:08.498064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:08.591064",
+      "window": "Microsoft Word - report.docx",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:08.878064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:09.008064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:38:09.118064",
+      "window": "Microsoft Word - report.docx",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:09.409064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:09.519064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:09.628064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:38:09.900064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:10.146064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:10.260064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:10.420064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:49.653064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:49.885064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:50.125064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:50.321064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:50.448064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:50.652064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:50.809064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:38:50.952064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:51.077064",
+      "window": "VSCode - project",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:51.273064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:51.403064",
+      "window": "VSCode - project",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:51.667064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:51.875064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:38:52.118064",
+      "window": "VSCode - project",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:52.337064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:52.596064",
+      "window": "VSCode - project",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:52.784064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:38:53.072064",
+      "window": "VSCode - project",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:53.268064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:53.403064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:38:53.549064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:09.669064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:09.763064",
+      "window": "Chrome - Gmail",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:10.015064",
+      "window": "Chrome - Gmail",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:10.278064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:10.509064",
+      "window": "Chrome - Gmail",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:10.774064",
+      "window": "Chrome - Gmail",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:10.888064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:10.978064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:11.223064",
+      "window": "Chrome - Gmail",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:11.355064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:11.569064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:11.807064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:11.958064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:12.068064",
+      "window": "Chrome - Gmail",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:12.182064",
+      "window": "Chrome - Gmail",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:12.450064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:12.561064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:12.738064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:12.957064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:13.107064",
+      "window": "Chrome - Gmail",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:13.218064",
+      "window": "Chrome - Gmail",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:13.438064",
+      "window": "Chrome - Gmail",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:44.661064",
+      "window": "Chrome - Gmail",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:44.780064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:45.038064",
+      "window": "Chrome - Gmail",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:45.246064",
+      "window": "Chrome - Gmail",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:45.356064",
+      "window": "Chrome - Gmail",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:45.501064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:45.700064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:45.818064",
+      "window": "Chrome - Gmail",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.027064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.212064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.309064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.424064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.569064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.805064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.885064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:46.970064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:47.112064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:47.273064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:47.515064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:47.712064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:47.857064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:39:48.113064",
+      "window": "Chrome - Gmail",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:48.355064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:48.500064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:48.639064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:48.933064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:49.218064",
+      "window": "Chrome - Gmail",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:39:49.471064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:12.559064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:12.799064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:13.017064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:13.266064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:13.367064",
+      "window": "Microsoft Word - report.docx",
+      "key": "w"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:13.479064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:13.624064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:13.838064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.046064",
+      "window": "Microsoft Word - report.docx",
+      "key": ":"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.129064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.227064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.310064",
+      "window": "Microsoft Word - report.docx",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.494064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.730064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:14.980064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:15.279064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:15.447064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:15.530064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:15.758064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:43.902064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.066064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.266064",
+      "window": "Terminal",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.399064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.496064",
+      "window": "Terminal",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.642064",
+      "window": "Terminal",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.817064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:44.915064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:40:45.158064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:45.326064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:45.558064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:45.853064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:46.153064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:46.246064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:46.456064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:46.624064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:40:46.798064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:46.940064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:47.103064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:40:47.278064",
+      "window": "Terminal",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:47.471064",
+      "window": "Terminal",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:40:47.694064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:06.829064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:07.110064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:07.218064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:07.305064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:07.411064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:07.539064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:07.803064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:08.030064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:08.223064",
+      "window": "VSCode - project",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:08.490064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:08.679064",
+      "window": "VSCode - project",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:08.812064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:08.925064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:09.033064",
+      "window": "VSCode - project",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:09.277064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:09.483064",
+      "window": "VSCode - project",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:09.640064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:09.784064",
+      "window": "VSCode - project",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:10.044064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:10.319064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:10.404064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:26.670064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:26.761064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:27.038064",
+      "window": "Terminal",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:27.203064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:27.413064",
+      "window": "Terminal",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:27.534064",
+      "window": "Terminal",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:27.625064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:27.922064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:28.087064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:28.371064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:28.504064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:28.782064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:29.010064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:29.286064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:29.416064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:29.711064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:29.987064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:30.171064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:30.334064",
+      "window": "Terminal",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:30.515064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:30.645064",
+      "window": "Terminal",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:30.870064",
+      "window": "Terminal",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:31.118064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:41.361064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:41.471064",
+      "window": "Chrome - Gmail",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:41.759064",
+      "window": "Chrome - Gmail",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:41.954064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.041064",
+      "window": "Chrome - Gmail",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.150064",
+      "window": "Chrome - Gmail",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.242064",
+      "window": "Chrome - Gmail",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.439064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.687064",
+      "window": "Chrome - Gmail",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.772064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:42.926064",
+      "window": "Chrome - Gmail",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:43.010064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:43.179064",
+      "window": "Chrome - Gmail",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:43.450064",
+      "window": "Chrome - Gmail",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:43.662064",
+      "window": "Chrome - Gmail",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:43.751064",
+      "window": "Chrome - Gmail",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:43.930064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:44.066064",
+      "window": "Chrome - Gmail",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:44.275064",
+      "window": "Chrome - Gmail",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:44.571064",
+      "window": "Chrome - Gmail",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:41:44.832064",
+      "window": "Chrome - Gmail",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:44.929064",
+      "window": "Chrome - Gmail",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:41:45.177064",
+      "window": "Chrome - Gmail",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:20.468064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:20.750064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:20.906064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:21.160064",
+      "window": "Notepad",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:21.319064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:21.405064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:21.542064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:42:21.762064",
+      "window": "Notepad",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:21.945064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:22.073064",
+      "window": "Notepad",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:22.162064",
+      "window": "Notepad",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:22.401064",
+      "window": "Notepad",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:22.558064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:22.800064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:42:23.032064",
+      "window": "Notepad",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:23.234064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:23.489064",
+      "window": "Notepad",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:23.765064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:42:24.058064",
+      "window": "Notepad",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:24.358064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:24.458064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:24.589064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:40.776064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:40.919064",
+      "window": "Microsoft Word - report.docx",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:41.036064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:41.248064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:41.403064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:41.602064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:41.740064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:41.864064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:42:42.082064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:42.287064",
+      "window": "Microsoft Word - report.docx",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:42.431064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:42.525064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:42.744064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:43.001064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:43.283064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:42:43.573064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:43.866064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:43.952064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:44.242064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:44.449064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:44.693064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:44.941064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:45.157064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:45.450064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:45.725064",
+      "window": "Microsoft Word - report.docx",
+      "key": "c"
+    },
+    {
+      "timestamp": "2025-10-18T18:42:45.837064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:03.997064",
+      "window": "Terminal",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:04.141064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:04.303064",
+      "window": "Terminal",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:04.480064",
+      "window": "Terminal",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:04.598064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:04.799064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:05.097064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:05.350064",
+      "window": "Terminal",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:05.578064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:05.790064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:05.940064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:06.065064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:06.204064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:06.477064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:06.705064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:06.855064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:07.124064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:07.295064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:07.574064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:07.667064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:07.864064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:08.014064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:08.169064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:08.439064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:08.593064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:08.798064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:08.883064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:09.135064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:17.385064",
+      "window": "Terminal",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:17.515064",
+      "window": "Terminal",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:17.754064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:17.991064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:18.210064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:18.387064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:18.676064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:18.792064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:18.923064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:19.073064",
+      "window": "Terminal",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:19.279064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:19.400064",
+      "window": "Terminal",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:19.510064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:19.593064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:19.871064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:20.169064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:20.429064",
+      "window": "Terminal",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:20.633064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:20.865064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.032064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.195064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.288064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.392064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.608064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.704064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:21.816064",
+      "window": "Terminal",
+      "key": "c"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:22.072064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:51.232064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:51.350064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:51.596064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:51.818064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:51.898064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:52.032064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:52.290064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:52.560064",
+      "window": "Microsoft Word - report.docx",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:52.718064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:52.902064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:53.001064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:53.167064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:53.362064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:53.630064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:53.755064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:53.946064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:54.056064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:54.341064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:54.477064",
+      "window": "Microsoft Word - report.docx",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:54.654064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:54.928064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:55.148064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:43:55.341064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:55.487064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:55.635064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:55.742064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:56.028064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:56.170064",
+      "window": "Microsoft Word - report.docx",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:43:56.366064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:13.487064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:13.585064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:13.701064",
+      "window": "Terminal",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:13.912064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.038064",
+      "window": "Terminal",
+      "key": "y"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.158064",
+      "window": "Terminal",
+      "key": "'"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.375064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.591064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.712064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.838064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:14.927064",
+      "window": "Terminal",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:15.067064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:15.211064",
+      "window": "Terminal",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:15.320064",
+      "window": "Terminal",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:15.552064",
+      "window": "Terminal",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:15.777064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:44:15.874064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:16.167064",
+      "window": "Terminal",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:16.393064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:44:16.523064",
+      "window": "Terminal",
+      "key": "4"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:16.690064",
+      "window": "Terminal",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:16.890064",
+      "window": "Terminal",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:51.181064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:51.466064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:51.634064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:51.807064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:51.894064",
+      "window": "Microsoft Word - report.docx",
+      "key": "w"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:52.081064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:52.258064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:52.539064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:52.628064",
+      "window": "Microsoft Word - report.docx",
+      "key": ":"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:52.783064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:44:52.970064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:53.179064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:53.396064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:53.648064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:53.923064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:54.163064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:54.246064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:44:54.350064",
+      "window": "Microsoft Word - report.docx",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:30.609064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:30.779064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:30.900064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:31.195064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:31.450064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:31.673064",
+      "window": "VSCode - project",
+      "key": "<BACKSPACE>"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:31.934064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:32.168064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:45:32.355064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:32.512064",
+      "window": "VSCode - project",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:32.805064",
+      "window": "VSCode - project",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:33.042064",
+      "window": "VSCode - project",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:33.253064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:33.463064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:45:33.698064",
+      "window": "VSCode - project",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:33.790064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:33.885064",
+      "window": "VSCode - project",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:34.165064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:45:34.407064",
+      "window": "VSCode - project",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:34.609064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:34.883064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:45:34.987064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:10.285064",
+      "window": "VSCode - project",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:10.464064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:10.657064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:10.815064",
+      "window": "VSCode - project",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:10.974064",
+      "window": "VSCode - project",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:11.210064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:11.458064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:11.582064",
+      "window": "VSCode - project",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:11.684064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:11.794064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:11.936064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:12.152064",
+      "window": "VSCode - project",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:12.360064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:12.516064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:12.633064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:12.839064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:12.935064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:13.071064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:13.352064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:13.622064",
+      "window": "VSCode - project",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:13.893064",
+      "window": "VSCode - project",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.096064",
+      "window": "VSCode - project",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.254064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.400064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.483064",
+      "window": "VSCode - project",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.679064",
+      "window": "VSCode - project",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.786064",
+      "window": "VSCode - project",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:14.905064",
+      "window": "VSCode - project",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:25.068064",
+      "window": "Notepad",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:25.231064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:25.402064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:25.702064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:25.923064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.080064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.196064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.296064",
+      "window": "Notepad",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.497064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.706064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.794064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:26.956064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:27.145064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:27.370064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:27.635064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:27.771064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:27.914064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:27.998064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:28.108064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:28.357064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:28.494064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:28.699064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:28.890064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:29.020064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:29.265064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:29.362064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:29.629064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:29.898064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:47.172064",
+      "window": "Microsoft Word - report.docx",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:47.451064",
+      "window": "Microsoft Word - report.docx",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:47.667064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:47.755064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:47.907064",
+      "window": "Microsoft Word - report.docx",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:48.049064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:48.340064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:48.576064",
+      "window": "Microsoft Word - report.docx",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:48.800064",
+      "window": "Microsoft Word - report.docx",
+      "key": "n"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:48.948064",
+      "window": "Microsoft Word - report.docx",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:49.047064",
+      "window": "Microsoft Word - report.docx",
+      "key": "u"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:49.141064",
+      "window": "Microsoft Word - report.docx",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:49.387064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:49.642064",
+      "window": "Microsoft Word - report.docx",
+      "key": "f"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:49.873064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:50.081064",
+      "window": "Microsoft Word - report.docx",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:50.321064",
+      "window": "Microsoft Word - report.docx",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:46:50.579064",
+      "window": "Microsoft Word - report.docx",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:50.758064",
+      "window": "Microsoft Word - report.docx",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:51.052064",
+      "window": "Microsoft Word - report.docx",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:46:51.346064",
+      "window": "Microsoft Word - report.docx",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:29.612064",
+      "window": "Terminal",
+      "key": "p"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:29.777064",
+      "window": "Terminal",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:29.949064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:30.042064",
+      "window": "Terminal",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:30.180064",
+      "window": "Terminal",
+      "key": "w"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:30.430064",
+      "window": "Terminal",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:30.572064",
+      "window": "Terminal",
+      "key": "r"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:30.694064",
+      "window": "Terminal",
+      "key": "d"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:30.942064",
+      "window": "Terminal",
+      "key": ":"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:31.111064",
+      "window": "Terminal",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:47:31.216064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:31.492064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:31.706064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:31.968064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:32.059064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:32.342064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:32.554064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:47:32.758064",
+      "window": "Terminal",
+      "key": "*"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:06.880064",
+      "window": "Notepad",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:06.969064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:07.144064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:07.402064",
+      "window": "Notepad",
+      "key": "l"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:07.617064",
+      "window": "Notepad",
+      "key": "o"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:07.770064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:48:07.988064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:08.189064",
+      "window": "Notepad",
+      "key": "h"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:08.382064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:08.593064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:08.851064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:48:09.132064",
+      "window": "Notepad",
+      "key": "i"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:09.377064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:09.620064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:48:09.858064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:09.946064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:48:10.181064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:10.319064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:10.403064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:10.522064",
+      "window": "Notepad",
+      "key": "t"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:10.713064",
+      "window": "Notepad",
+      "key": " "
+    },
+    {
+      "timestamp": "2025-10-18T18:48:10.902064",
+      "window": "Notepad",
+      "key": "m"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:11.133064",
+      "window": "Notepad",
+      "key": "e"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:11.224064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:11.308064",
+      "window": "Notepad",
+      "key": "s"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:11.474064",
+      "window": "Notepad",
+      "key": "a"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:11.575064",
+      "window": "Notepad",
+      "key": "g"
+    },
+    {
+      "timestamp": "2025-10-18T18:48:11.698064",
+      "window": "Notepad",
+      "key": "e"
+    }
+  ]
+}
